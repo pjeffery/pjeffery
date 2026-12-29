@@ -17,6 +17,9 @@ C# / .NET · TypeScript · JavaScript · React · Node.js · PHP · SQL · Postg
 
 ## Portfolio
 
-Selected standalone developer tools and application examples are being prepared for public release. Commercial applications and production infrastructure remain private.
+- [Mail Sandbox](https://github.com/pjeffery/mail-sandbox) — SMTP capture, email testing, React administration and PostgreSQL.
+- [Random User API](https://github.com/pjeffery/random-user-api) — synthetic identity generation, REST APIs, quotas and MongoDB.
+
+Commercial applications and production infrastructure remain private.
 
 Based in Sydney, Australia.
